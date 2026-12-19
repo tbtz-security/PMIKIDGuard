@@ -1,0 +1,1 @@
+This project uses Kali Linux, Python, Scapy, and an ESP32 device. Wireless packets are captured in monitor mode and analyzed for EAPOL and PMKID patterns. A threshold-based detection approach is applied to identify suspicious behavior.

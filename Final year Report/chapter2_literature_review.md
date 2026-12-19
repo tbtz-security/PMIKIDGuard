@@ -1,0 +1,1 @@
+Existing Wireless Intrusion Detection Systems primarily focus on detecting deauthentication attacks, rogue access points, and flooding attacks. However, limited research exists on real-time detection of PMKID harvesting. Previous studies highlight the stealthy nature of PMKID attacks, creating a gap that this project aims to address.

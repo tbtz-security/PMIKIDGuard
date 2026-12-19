@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.pcap
+*.pcapng
+*.cap

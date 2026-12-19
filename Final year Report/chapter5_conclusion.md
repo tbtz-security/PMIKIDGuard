@@ -1,0 +1,1 @@
+PMKIDGuard demonstrates that PMKID-based wireless attacks can be detected using passive monitoring techniques. The system provides a foundation for future improvements such as machine learning-based detection and WPA3 support.
